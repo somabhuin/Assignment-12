@@ -92,7 +92,7 @@ function Checkout() {
     );
 
     dispatch(clearCart());
-    navigate("//order-confirmation");
+    navigate("/order-confirmation");
   };
 
   if (!user) {
